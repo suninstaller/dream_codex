@@ -1,0 +1,48 @@
+name: dream_codex
+description: Dream Codex MVP Phase 1
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.0
+  flutter_sound: ^9.2.13
+  just_audio: ^0.9.28
+  alarm: ^3.0.0
+  permission_handler: ^10.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.0
+  build_runner: ^2.3.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/delta_432.mp3
+    - assets/audio/theta_528.mp3
+    - assets/audio/crown_963.mp3
+    - assets/images/glyph_1.png
+    - assets/images/glyph_2.png
+    - assets/images/glyph_3.png
+    - assets/images/glyph_4.png
+    - assets/images/glyph_5.png
+    - assets/images/glyph_6.png
+    - assets/images/glyph_7.png
+    - assets/images/glyph_8.png
+    - assets/images/glyph_9.png
+    - assets/images/glyph_10.png
+    - assets/images/glyph_11.png
+    - assets/images/glyph_12.png
+    - assets/images/glyph_13.png
+    - assets/images/glyph_14.png
+    - assets/images/glyph_15.png
+    - assets/images/glyph_16.png
